@@ -37,7 +37,7 @@
 | [Bondi](https://github.com/shaaban-nasr/Bondi) | Responsive agency landing page built with Bootstrap. | HTML, CSS, Bootstrap | [Live Demo](https://shaaban-nasr.github.io/Bondi/) |
 | [Leon-Template](https://github.com/shaaban-nasr/Leon-Template) | Minimal responsive agency website template. | HTML, CSS | [Live Demo](https://shaaban-nasr.github.io/Leon-Template/) |
 | [personal-website](https://github.com/shaaban-nasr/personal-website) | Clean personal website template. | HTML, CSS | [Live Demo](https://shaaban-nasr.github.io/personal-website/) |
-| [Kasper-template](https://github.com/shaaban-nasr/Kasper-template) | One-page creative website template. | HTML, CSS | [—](https://shaaban-nasr.github.io/Kasper-template/) |
+| [Kasper-template](https://github.com/shaaban-nasr/Kasper-template) | One-page creative website template. | HTML, CSS | [Live Demo](https://shaaban-nasr.github.io/Kasper-template/) |
 
 ## Connect
 
